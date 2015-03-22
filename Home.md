@@ -1,3 +1,4 @@
 eXtemeScale
 
-This is a rudimentary Sample program with IBM eXtremeScale
+This is a rudimentary sample program with IBM eXtremeScale.
+Testet on:
